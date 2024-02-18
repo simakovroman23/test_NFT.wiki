@@ -1,5 +1,5 @@
 // Идентификатор лицензии SPDX: только AGPL-3.0
-прагматическая надежность >=0,8,0;
+прагматическая надежность >=0,10,0;
 
 /// @notice Современная, минималистичная и экономичная реализация ERC-721.
 /// @author Solmate (https://github.com/transmissions11/solmate/blob/main/src/tokens/ERC721.sol)
